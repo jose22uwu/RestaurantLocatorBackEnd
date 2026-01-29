@@ -1,0 +1,8 @@
+---
+name: databaseconventions
+description: for data bases you only use snake_case convention with full words and never abreviatures
+---
+
+# Overview
+
+Insert overview text here. The agent will only see this should they choose to apply the rule.
